@@ -1,6 +1,6 @@
 <!-- Profile README for Isha -->
 
-# 👋 Hi, I'm Isha Chhoda  
+# 👋 Hi, I'm Isha  
 
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,100:8A2BE2&height=200&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=35&fontColor=fff&animation=fadeIn)
 
@@ -10,7 +10,7 @@
 - 🤖 Passionate about AI/ML, Deep Learning & building impactful apps  
 - ✨ Love contributing to open-source and exploring new tech  
 
----
+
 
 ## 🛠️ Tech Stack  
 
@@ -23,7 +23,7 @@
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 
----
+
 
 ## 🌟 Featured Projects  
 
@@ -35,9 +35,7 @@
 
 - 📱 Android Student Help App (Kotlin) – seniors help juniors solve doubts, earn credits  
 
-*(Pin these repositories on your profile to show them prominently!)*  
 
----
 
 ## 📊 GitHub Stats  
 
@@ -45,14 +43,14 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Isha290503&layout=compact&theme=radical)  
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=290503&theme=radical)
 
----
+
 
 ## 📫 Connect With Me  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://linkedin.com/in/Isha-)  
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:isha.id2905@gmail.com)  
 
----
+
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:FF69B4&height=120&section=footer)
 
